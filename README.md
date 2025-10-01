@@ -27,7 +27,7 @@ Clone the repository:
 
 bash
 Copy code
-git clone https://github.com/your-username/showroom-management-system.git
+git clone https://github.com/Shravan-Gupta06/showroom-management-system.git
 Navigate to the project folder:
 
 bash
